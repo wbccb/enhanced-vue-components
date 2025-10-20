@@ -1,0 +1,19 @@
+{
+  "name": "enhanced-vue-components",
+  "private": true,
+  "description": "A collection of enhanced Vue components based on open-source projects",
+  "workspaces": [
+    "packages/**/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "publish:vue2": "pnpm -r --filter './packages/vue2/*' publish",
+    "publish:vue3": "pnpm -r --filter './packages/vue3/*' publish",
+    "publish:all": "pnpm -r publish"
+  },
+  "devDependencies": {
+    "pnpm": "^9.0.0",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@10.2.1+sha1.48adf39a4ab751eda7b73b99447d1f0b6d227e02"
+}
